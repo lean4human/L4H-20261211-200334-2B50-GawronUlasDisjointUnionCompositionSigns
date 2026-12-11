@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-200334-2B50-GawronUlasDisjointUnionCompositionSigns",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For a set $D$ of positive integers, let $c_D(i,n)$ be the number of ordered lists of exactly $i$ parts from $D$ whose sum is $n$. Define\n$$\nS_{D,0}(n)=\\sum_{i=0}^{n}(-1)^i c_D(i,n),\\qquad g_D(n)=(-1)^n S_{D,0}(n).\n$$\n\nDetermine for which disjoint pairs $A,B$ the following implication holds. Does it hold for every such pair?\n$$\n\\bigl(\\forall n\\in\\mathbb N,\\ g_A(n)\\ge 0\\bigr)\\ \\land\\\n\\bigl(\\forall n\\in\\mathbb N,\\ g_B(n)\\ge 0\\bigr)\n\\quad\\Longrightarrow\\quad \\forall n\\in\\mathbb N,\\ g_{A\\cup B}(n)\\ge 0.\n$$\n\nThe authors also ask for sufficient conditions derived from the reciprocal generating-function identity. With $G_D(x)=\\sum_{n\\ge 0}g_D(n)x^n$, its specialization to these signed sums is\n$$\nG_A(x)^{-1}+G_B(x)^{-1}-G_{A\\cup B}(x)^{-1}=1.\n$$",
+          "title": "Gawron–Ulas Problem on Composition Signs for Disjoint Unions",
+          "value": "Determines whether disjoint unions preserve nonnegativity in every degree of the signed sums over ordered compositions."
+        },
+        "zh": {
+          "statement": "对任意正整数部件集 $D$，令 $c_D(i,n)$ 为恰有 $i$ 项、各项属于 $D$ 且总和为 $n$ 的有序列表数。定义\n$$\nS_{D,0}(n)=\\sum_{i=0}^{n}(-1)^i c_D(i,n),\\qquad g_D(n)=(-1)^n S_{D,0}(n).\n$$\n\n求下述蕴含对哪些互不相交的 $A,B$ 成立。它是否对每一对这样的集合都成立？\n$$\n\\bigl(\\forall n\\in\\mathbb N,\\ g_A(n)\\ge 0\\bigr)\\ \\land\\\n\\bigl(\\forall n\\in\\mathbb N,\\ g_B(n)\\ge 0\\bigr)\n\\quad\\Longrightarrow\\quad \\forall n\\in\\mathbb N,\\ g_{A\\cup B}(n)\\ge 0.\n$$\n\n作者还问能否从生成函数的倒数关系推出充分条件。令 $G_D(x)=\\sum_{n\\ge 0}g_D(n)x^n$，该关系应用于上述带符号的和时为\n$$\nG_A(x)^{-1}+G_B(x)^{-1}-G_{A\\cup B}(x)^{-1}=1.\n$$",
+          "title": "Gawron–Ulas 关于不交并的有序拆分符号问题",
+          "value": "判定在每个次数上均非负的有序拆分带符号和是否具有不交并封闭性。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Filip Gawron",
+          "Maciej Ulas"
+        ],
+        "locator": "Section Four, page eleven, Problem Four dot Three and the closing paragraph on reciprocal generating functions",
+        "path": "README.md",
+        "prior_credit": "Filip Gawron and Maciej Ulas posed the disjoint-union question and gave the reciprocal generating-function identity in their preprint.",
+        "revision": "6d5a48c54225b6279e837a3a04a39e1d8403f9c2",
+        "sha256": "5d3273084cdc39a0eac5407338a0a3b758cd5b113f88c3e70eb603f1c61222f5"
+      },
+      "state": "preparing",
+      "target_digest": "90abf47e4c3642bc3e2b8f1ed46cdb4db7c9fc0bf7f98352b863f8201d54ebe6"
+    }
+  }
 }
